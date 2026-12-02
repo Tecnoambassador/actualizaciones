@@ -150,6 +150,12 @@
     "description_en": "Send mails from the back office with the native shop mail settings: floating button, customer address book, attachments that are never stored, full editor and predefined messages.",
     "icon": "tecnomail.png"
   },
+  "tecnomensajes": {
+    "name": "Tecno Mensajes",
+    "description": "Mensajes de pedidos vistosos y amigables: convierte tus mensajes predefinidos en mails con tarjetas, avisos y botones, sin tocar los originales.",
+    "description_en": "Rich, friendly order messages: turns your predefined messages into emails with cards, alerts and buttons, without touching the originals.",
+    "icon": "tecnomensajes.png"
+  },
   "tecnomenu": {
     "name": "Tecno Menú",
     "description": "Barra fija con buscador, carrito lateral, menú de categorías y árbol de categorías para tu tienda.",
