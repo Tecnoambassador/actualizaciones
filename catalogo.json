@@ -240,6 +240,12 @@
     "description_en": "2-step verification (TOTP) for the back office.",
     "icon": "tecnoseguridad.png"
   },
+  "tecnotarjetas": {
+    "name": "Tecno Tarjetas",
+    "description": "Carrusel de tarjetas grandes y grilla de tarjetas chicas con color, título, imagen y enlace.",
+    "description_en": "Carousel of large cards and grid of small cards with color, title, image and link.",
+    "icon": "tecnotarjetas.png"
+  },
   "tecnovitrina": {
     "name": "Tecno Vitrina",
     "description": "Muestra hasta 6 categorías a elección, cada una en su propia fila de productos, con animaciones de entrada a elegir.",
