@@ -246,6 +246,12 @@
     "description_en": "Carousel of large cards and grid of small cards with color, title, image and link.",
     "icon": "tecnotarjetas.png"
   },
+  "tecnotemporadas": {
+    "name": "Tecno Temporadas",
+    "description": "Looks de temporada para la tienda (Navidad, Año Nuevo y más): colores, nieve o confeti, luces y un personaje animado. Se activan por fecha y se apagan solos.",
+    "description_en": "Seasonal looks for the store (Christmas, New Year and more): colors, snow or confetti, lights and an animated character. They turn on by date and switch off by themselves.",
+    "icon": "tecnotemporadas.png"
+  },
   "tecnovitrina": {
     "name": "Tecno Vitrina",
     "description": "Muestra hasta 6 categorías a elección, cada una en su propia fila de productos, con animaciones de entrada a elegir.",
