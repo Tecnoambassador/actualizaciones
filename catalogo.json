@@ -228,6 +228,12 @@
     "description_en": "Makes it harder to copy your store's content: blocks right click, text selection and inspector shortcuts, and protects images.",
     "icon": "tecnoproteccion.png"
   },
+  "tecnopwa": {
+    "name": "Tecno PWA",
+    "description": "Convierte la tienda en una app instalable para Android y iPhone, sin pasar por las tiendas de apps: banner de instalación y barra superior del celular con el color de tu web.",
+    "description_en": "Turns the store into an installable app for Android and iPhone, without going through the app stores: install banner and a phone top bar that matches your site's color.",
+    "icon": "tecnopwa.png"
+  },
   "tecnoscan": {
     "name": "TecnoScan · Escáner de códigos de barra para móvil",
     "description": "Agrega un botón junto al buscador que abre la cámara del móvil, lee el código de barras y lleva directo al producto.",
