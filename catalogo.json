@@ -138,6 +138,12 @@
     "description_en": "Send mails from the back office with the native shop mail settings: floating button, customer address book, attachments that are never stored, full editor and predefined messages.",
     "icon": "tecnomail.png"
   },
+  "tecnomailpro": {
+    "name": "Tecno Mail Pro",
+    "description": "Correo completo dentro del back office: bandeja de entrada y envío con cuentas de Gmail, Outlook, Hotmail y Yahoo, carpetas, buscador, firmas, adjuntos y mensajes predefinidos.",
+    "description_en": "Full email inside the back office: inbox and sending with Gmail, Outlook, Hotmail and Yahoo accounts, folders, search, signatures, attachments and predefined messages.",
+    "icon": "tecnomailpro.png"
+  },
   "tecnomensajes": {
     "name": "Tecno Mensajes",
     "description": "Mensajes de pedidos vistosos y amigables: convierte tus mensajes predefinidos en mails con tarjetas, avisos y botones, sin tocar los originales.",
